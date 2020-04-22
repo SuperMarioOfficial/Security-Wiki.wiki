@@ -1,8 +1,8 @@
 
 #### Alternatives
-- DeNiSe is an old proof of concept dns tunneling client/server written in python
-- DNScapy allows creation of an SSH tunnel over DNS
-- dnscat2 is specialized in command and control activities, written in C for the client side it compiles on most modern systems, uses encryption and some features to add resiliency on the UDP transport protocol
+- ***DeNiSe*** is an old proof of concept dns tunneling client/server written in python
+- ***DNScapy*** allows creation of an SSH tunnel over DNS
+- ***dnscat2*** is specialized in command and control activities, written in C for the client side it compiles on most modern systems, uses encryption and some features to add resiliency on the UDP transport protocol
 
 #### References
 - [Chapter 15 DNS Messages](https://www.zytrax.com/books/dns/ch15/)
