@@ -17,7 +17,6 @@
 - [dns-tunneling-with-iodine](https://calebmadrigal.com/dns-tunneling-with-iodine/)
 - [using-iodine-for-dns-tunneling-c2-to-bypass-egress-filtering](https://trustfoundry.net/using-iodine-for-dns-tunneling-c2-to-bypass-egress-filtering/)
 - [data-exfiltration-dns-tunnelling-using-iodine](https://www.pentestpartners.com/security-blog/data-exfiltration-dns-tunnelling-using-iodine/)
-
 - [--------------------------------]
 - [setting-up-an-iodine-server](https://rossmarks.uk/blog/setting-up-an-iodine-server/)
 - [dns-tunnelling-with-iodine](https://jmpesp.me/dns-tunnelling-with-iodine/)
@@ -34,11 +33,11 @@
 - [DNS tunneling with iodine](https://gist.github.com/nukeador/7483958)
 - [Learn how easy is to bypass firewalls using DNS tunneling (and also how to block it)](https://medium.com/@galolbardes/learn-how-easy-is-to-bypass-firewalls-using-dns-tunneling-and-also-how-to-block-it-3ed652f4a000)
 
-- ---- GoDaddy -----
+- ---- ***GoDaddy*** -----
 - [add-an-ns-record](https://nl.godaddy.com/help/add-an-ns-record-19212)
 - [Example step 1 for GoDaddy: Delegation of your subdomain](https://help.sendinblue.com/hc/en-us/articles/209564665-Example-step-1-for-GoDaddy-Delegation-of-your-subdomain)
 
-- ---- Tools -----
+- ---- ***Tools*** -----
 - [iodine/check-it/](https://code.kryo.se/iodine/check-it/)
 - [Certbot once to automatically get free HTTPS certificates forever.](https://certbot.eff.org/lets-encrypt/ubuntuxenial-other)
 - [digwebinterface](https://www.digwebinterface.com/?hostnames=tunnel.sailboatscout.nl&type=&trace=on&location=on&useresolver=8.8.4.4&ns=all&nameservers=)
