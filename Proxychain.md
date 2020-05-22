@@ -1,0 +1,5 @@
+- https://github.com/rofl0r/proxychains-ng
+- https://cyb-3-rw-1-z4rd.gitbook.io/cyberbook/pivoting-and-tunneling
+- https://github.com/haad/proxychains
+- https://github.com/sshuttle/sshuttle
+- https://www.hackwhackandsmack.com/?p=1021
